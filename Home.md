@@ -7,3 +7,4 @@ Welcome to the holos-Project wiki!
 ### CRC Cards / UML
 
 ## Miscellaneous
+[Meeting Minutes](https://github.com/CMPUT301W24T57/holos-Project/wiki/Meeting-Minutes)

@@ -15,3 +15,8 @@
 | ------------- | ------------- |
 | Purpose(s)      |  Hosts/organizes events |
 | Collaborator(s) |  Test |
+
+| Administrator |  |
+| ------------- | ------------- |
+| Purpose(s)      |  Admin privileges over events, profiles, and images |
+| Collaborator(s) |  Test |

@@ -17,5 +17,5 @@
 
 | Event |  |
 | ------------- | ------------- |
-| Purpose(s)      |  Contains associated QR Code, details and photos of an event |
-| Collaborator(s) |  Test |
+| Purpose(s)      | <p> Contains associated QR Code, details and photos of an event </p> |
+| Collaborator(s) |  <p> MainActivity </p> |

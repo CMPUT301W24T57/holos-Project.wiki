@@ -27,5 +27,5 @@
 
 | MainActivity |  |
 | ------------- | ------------- |
-| Purpose(s)      | <p> </p> |
+| Purpose(s)      | <p> Performs the various functions of the app </p> |
 | Collaborator(s) |  <p> MainActivity </p> |

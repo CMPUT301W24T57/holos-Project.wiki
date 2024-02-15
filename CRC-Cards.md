@@ -13,5 +13,5 @@
 
 | Organizer |  |
 | ------------- | ------------- |
-| Purpose(s)      |  Hosts/Handles Events |
+| Purpose(s)      |  Hosts/organizes events |
 | Collaborator(s) |  Test |

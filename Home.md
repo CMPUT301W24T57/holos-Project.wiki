@@ -5,9 +5,9 @@ See the eClass for the [project description](https://eclass.srv.ualberta.ca/mod/
 ## [Project Part 2](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590582)
 ### [Project Backlog](https://github.com/orgs/CMPUT301W24T57/projects/1)
 
-### UI Mockup & Storyboard
+### UI Mockup / Storyboard
 
-### CRC Cards / UML
+### [CRC Cards](https://github.com/CMPUT301W24T57/holos-Project/wiki/CRC-Cards)
 
 ## Miscellaneous
 [Meeting Minutes](https://github.com/CMPUT301W24T57/holos-Project/wiki/Meeting-Minutes)

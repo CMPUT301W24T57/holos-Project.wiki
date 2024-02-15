@@ -24,3 +24,8 @@
 | ------------- | ------------- |
 | Purpose(s)      | <p> Contains associated QR Code, details and photos of an event </p> |
 | Collaborator(s) |  <p> MainActivity </p> |
+
+| MainActivity |  |
+| ------------- | ------------- |
+| Purpose(s)      | <p> </p> |
+| Collaborator(s) |  <p> MainActivity </p> |

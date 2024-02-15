@@ -8,7 +8,7 @@
 | Organizer |  |
 | ------------- | ------------- |
 | Purpose(s)      |  Hosts/shares events |
-| Collaborator(s) |  Test |
+| Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Administrator </p>  |
 
 | Administrator |  |
 | ------------- | ------------- |

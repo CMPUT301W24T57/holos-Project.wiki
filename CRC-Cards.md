@@ -3,14 +3,14 @@
 | User  |  |
 | ------------- | ------------- |
 | Purpose(s)      |  <p> Represents a user </p> <p> Is extended by other classes </p> |
-| Collaborator(s) |  <p> Attendee </p> <p> Organizer </p> <p> Administrator </p> |
+| Collaborator(s) |  <p> Attendee </p> <p> Organizer </p> <p> Administrator </p> <p> Event </p> |
 
 | Organizer |  |
 | ------------- | ------------- |
 | Purpose(s)      |  Hosts/shares events |
-| Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Administrator </p>  |
+| Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Administrator </p> <p> Event </p> |
 
 | Administrator |  |
 | ------------- | ------------- |
 | Purpose(s)      |  <p> ability to view and delete events, profiles, and images </p> |
-| Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Organizer </p> |
+| Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Organizer </p> <p> Event </p> |

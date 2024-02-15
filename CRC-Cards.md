@@ -8,7 +8,7 @@
 
 | User  |  |
 | ------------- | ------------- |
-| Purpose(s)      |  <p> Goes to events </p> <p> Represents a user </p> <p> Is extended by other classes </p> |
+| Purpose(s)      |  <p> Represents a user </p> <p> Is extended by other classes </p> |
 | Collaborator(s) |  Test |
 
 | Organizer |  |

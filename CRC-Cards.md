@@ -12,5 +12,5 @@
 
 | Administrator |  |
 | ------------- | ------------- |
-| Purpose(s)      |  ability to view and delete events, profiles, and images |
-| Collaborator(s) |  Test |
+| Purpose(s)      |  <p> ability to view and delete events, profiles, and images </p> |
+| Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Organizer </p> |

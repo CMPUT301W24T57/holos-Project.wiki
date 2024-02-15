@@ -15,6 +15,11 @@
 | Purpose(s)      |  <p> ability to view and delete events, profiles, and images </p> |
 | Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Organizer </p> <p> Event </p> |
 
+| Attendee |  |
+| ------------- | ------------- |
+| Purpose(s)      |  <p> check in to/register for upcoming events </p> |
+| Collaborator(s) |  <p> Administrator </p> <p> User </p> <p> Organizer </p> <p> Event </p> |
+
 | Event |  |
 | ------------- | ------------- |
 | Purpose(s)      | <p> Contains associated QR Code, details and photos of an event </p> |

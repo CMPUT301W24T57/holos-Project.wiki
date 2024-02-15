@@ -18,5 +18,5 @@
 
 | Administrator |  |
 | ------------- | ------------- |
-| Purpose(s)      |  Admin privileges over events, profiles, and images |
+| Purpose(s)      |  ability to view and delete events, profiles, and images |
 | Collaborator(s) |  Test |

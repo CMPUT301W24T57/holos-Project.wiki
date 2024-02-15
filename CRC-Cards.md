@@ -13,7 +13,7 @@
 
 | Organizer |  |
 | ------------- | ------------- |
-| Purpose(s)      |  Hosts/organizes events |
+| Purpose(s)      |  Hosts/shares events |
 | Collaborator(s) |  Test |
 
 | Administrator |  |

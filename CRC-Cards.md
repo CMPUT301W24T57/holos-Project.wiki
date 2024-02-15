@@ -2,13 +2,13 @@
 ### Template
 | Class Name  |  |
 | ------------- | ------------- |
-| Purpose(s)      |  Test |
+| Purpose(s)      |  <p> Item 1 </p> <p> Item 2 </p> <p> etc. </p> |
 | Collaborator(s) |  Test |
 
 
 | User  |  |
 | ------------- | ------------- |
-| Purpose(s)      |  Goes to events |
+| Purpose(s)      |  <p> Goes to events </p> <p> Represents a user </p> <p> Is extended by other classes </p> |
 | Collaborator(s) |  Test |
 
 | Organizer |  |

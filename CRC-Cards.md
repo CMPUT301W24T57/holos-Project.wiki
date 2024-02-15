@@ -10,3 +10,8 @@
 | ------------- | ------------- |
 | Purpose(s)      |  Goes to events |
 | Collaborator(s) |  Test |
+
+| Organizer |  |
+| ------------- | ------------- |
+| Purpose(s)      |  Hosts/Handles Events |
+| Collaborator(s) |  Test |

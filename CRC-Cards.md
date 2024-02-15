@@ -14,3 +14,8 @@
 | ------------- | ------------- |
 | Purpose(s)      |  <p> ability to view and delete events, profiles, and images </p> |
 | Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Organizer </p> <p> Event </p> |
+
+| Event |  |
+| ------------- | ------------- |
+| Purpose(s)      |  Contains associated QR Code, details and photos of an event |
+| Collaborator(s) |  Test |

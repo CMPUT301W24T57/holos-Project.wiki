@@ -6,7 +6,7 @@ See the eClass for the [project description](https://eclass.srv.ualberta.ca/mod/
 ### [Project Backlog](https://github.com/orgs/CMPUT301W24T57/projects/1)
 - Completed Feb 14
 
-### [UI Mockup / Storyboard](https://www.figma.com/file/NnDRysrEwl5sT8c63DehF7/Untitled?type=design&node-id=1-2&mode=design&t=FWI2fsrf5PJEjrtL-0)
+### [UI Mockup / Storyboard](https://github.com/CMPUT301W24T57/holos-Project/wiki/Storyboarding)
 
 ### [CRC Cards](https://github.com/CMPUT301W24T57/holos-Project/wiki/CRC-Cards)
 

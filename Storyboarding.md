@@ -1,4 +1,4 @@
-### Basic Iteration 1 (Feb 15)
+### Basic Iteration 2 (Feb 16)
 
 
 ![User Interface Mockups (1)](https://github.com/CMPUT301W24T57/holos-Project/assets/82182216/94a40f78-1b9b-4f90-a16a-4c1d1c693bd1)

@@ -2,45 +2,45 @@
 
 | User  |  |
 | ------------- | ------------- |
-| Purpose(s)      |  <p> Represents a user </p> <p> Is extended by other classes </p> |
+| Responsibility(s)      |  <p> Represents a user </p> <p> Is extended by other classes </p> |
 | Collaborator(s) |  <p> Attendee </p> <p> Organizer </p> <p> Administrator </p> <p> Event </p> |
 
 | Organizer |  |
 | ------------- | ------------- |
-| Purpose(s)      |  Hosts/shares events |
+| Responsibility(s)      |  Hosts/shares events |
 | Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Administrator </p> <p> Event </p> |
 
 | Administrator |  |
 | ------------- | ------------- |
-| Purpose(s)      |  <p> ability to view and delete events, profiles, and images </p> |
+| Responsibility(s)      |  <p> ability to view and delete events, profiles, and images </p> |
 | Collaborator(s) |  <p> Attendee </p> <p> User </p> <p> Organizer </p> <p> Event </p> |
 
 | Attendee |  |
 | ------------- | ------------- |
-| Purpose(s)      |  <p> check in to/register for upcoming events </p> |
+| Responsibility(s)      |  <p> check in to/register for upcoming events </p> |
 | Collaborator(s) |  <p> Administrator </p> <p> User </p> <p> Organizer </p> <p> Event </p> |
 
 | Event |  |
 | ------------- | ------------- |
-| Purpose(s)      | <p> Contains associated QR Code, details and photos of an event </p> |
+| Responsibility(s)      | <p> Contains associated QR Code, details and photos of an event </p> |
 | Collaborator(s) |  <p> MainActivity </p> |
 
 | MainActivity |  |
 | ------------- | ------------- |
-| Purpose(s)      | <p> Performs the various functions of the app </p> |
+| Responsibility(s)      | <p> Performs the various functions of the app </p> |
 | Collaborator(s) |  <p> MainActivity </p> |
 
 | QR Code |  |
 | ------------- | ------------- |
-| Purpose(s)      | <p> Contains and handles information and processes regarding a QR Code </p> |
+| Responsibility(s)      | <p> Contains and handles information and processes regarding a QR Code </p> |
 | Collaborator(s) |  <p> MainActivity </p> <p> Event </p> |
 
 | Notifications |  |
 | ------------- | ------------- |
-| Purpose(s)      | <p> Handles different types of notifications, and the actions surrounding them </p> |
+| Responsibility(s)      | <p> Handles different types of notifications, and the actions surrounding them </p> |
 | Collaborator(s) |  <p> MainActivity </p> <p> User </p> |
 
 | Geolocation / Map |  |
 | ------------- | ------------- |
-| Purpose(s)      | <p> Handles information and processes regarding the geolocation map </p> |
+| Responsibility(s)      | <p> Handles information and processes regarding the geolocation map </p> |
 | Collaborator(s) |  <p> MainActivity </p> <p> Event </p> |

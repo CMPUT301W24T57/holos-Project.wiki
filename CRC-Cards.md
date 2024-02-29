@@ -29,3 +29,18 @@
 | ------------- | ------------- |
 | Purpose(s)      | <p> Performs the various functions of the app </p> |
 | Collaborator(s) |  <p> MainActivity </p> |
+
+| QR Code |  |
+| ------------- | ------------- |
+| Purpose(s)      | <p> Contains and handles information and processes regarding a QR Code </p> |
+| Collaborator(s) |  <p> MainActivity </p> |
+
+| Notifications |  |
+| ------------- | ------------- |
+| Purpose(s)      | <p> Handles different types of notifications, and the actions surrounding them </p> |
+| Collaborator(s) |  <p> MainActivity </p> |
+
+| Geolocation / Map |  |
+| ------------- | ------------- |
+| Purpose(s)      | <p> Handles information and processes regarding the geolocation map </p> |
+| Collaborator(s) |  <p> MainActivity </p> |

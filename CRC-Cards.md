@@ -33,14 +33,14 @@
 | QR Code |  |
 | ------------- | ------------- |
 | Purpose(s)      | <p> Contains and handles information and processes regarding a QR Code </p> |
-| Collaborator(s) |  <p> MainActivity </p> |
+| Collaborator(s) |  <p> MainActivity </p> <p> Event </p> |
 
 | Notifications |  |
 | ------------- | ------------- |
 | Purpose(s)      | <p> Handles different types of notifications, and the actions surrounding them </p> |
-| Collaborator(s) |  <p> MainActivity </p> |
+| Collaborator(s) |  <p> MainActivity </p> <p> User </p> |
 
 | Geolocation / Map |  |
 | ------------- | ------------- |
 | Purpose(s)      | <p> Handles information and processes regarding the geolocation map </p> |
-| Collaborator(s) |  <p> MainActivity </p> |
+| Collaborator(s) |  <p> MainActivity </p> <p> Event </p> |

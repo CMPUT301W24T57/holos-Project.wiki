@@ -5,7 +5,7 @@ See the eClass for the [project description](https://eclass.srv.ualberta.ca/mod/
 ## [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590584)
 ### [UML Diagram for Project Part 3](https://github.com/CMPUT301W24T57/holos-Project/wiki/UML-Diagram-(Project-Part-%233))
 - Product Backlog contains 15 completed items. 
-- Main contains Javadocs. 
+- Main Branch contains Javadocs. 
 
 ## [Project Part 2](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590582)
 ### [Project Backlog](https://github.com/orgs/CMPUT301W24T57/projects/1)

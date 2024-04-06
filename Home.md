@@ -3,7 +3,7 @@ Welcome to the holos-Project wiki!
 See the eClass for the [project description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575).
 
 ## [Project Part 4](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590586)
-### [Updated Storyboard / UI Elements for Part 4](https://github.com/CMPUT301W24T57/holos-Project/wiki/UML-Diagram-(Project-Part-%233))
+### [Updated Storyboard / UI Elements for Part 4](https://github.com/CMPUT301W24T57/holos-Project/wiki/Storyboard-UI-Project-Part-%234)
 
 
 ## [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590584)

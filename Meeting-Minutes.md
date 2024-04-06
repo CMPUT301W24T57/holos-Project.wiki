@@ -15,4 +15,26 @@
 - Discussed potential problems
 
 
+#### March 13, 2024
+- Did Project Part #3 Demo
+- Received Feedback, discussed how we would address feedback
+- Reflected on Project Part #3, what could we do better for Part #4
+- Distributed remaining work for Project Part #4 Between members
+
+#### March 20, 2024
+- Received feedback about the current progress of our project
+- Group members discussed how to implement remaining topics
+
+#### March 27, 2024
+- 
+
+#### April 3, 2024
+- 
+
+
+
+
+
+
+
 
